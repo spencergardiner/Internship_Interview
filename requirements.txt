@@ -1,0 +1,20 @@
+# standard python data science pacakges
+
+# NOTE: install uv, then install requirements
+
+# data processing
+pandas
+scipy
+scikit-learn
+
+# visualization
+matplotlib
+plotly
+seaborn
+
+# development
+pytest
+debugpy
+
+# miscellaneous
+jupyter
